@@ -2,13 +2,6 @@
   {
     "url": "http://1dh.l.cd/",
     "name": "文件中转站",
-    "latency_ms": 1075.98,
-    "http_status": 200,
-    "ts": "2026-12-04 06:30:38"
-  },
-  {
-    "url": "http://1dh.l.cd/",
-    "name": "文件中转站",
     "latency_ms": 2674.97,
     "http_status": 200,
     "ts": "2026-12-04 10:35:20"
@@ -33,6 +26,13 @@
     "latency_ms": 853.56,
     "http_status": 200,
     "ts": "2026-12-04 22:40:30"
+  },
+  {
+    "url": "http://1dh.l.cd/",
+    "name": "文件中转站",
+    "latency_ms": 564.59,
+    "http_status": 200,
+    "ts": "2026-12-05 02:45:27"
   },
   {
     "url": "http://dkjdkj.tttttttttt.top/",
@@ -72,13 +72,6 @@
   {
     "url": "http://wdzzzyx.tttttttttt.top",
     "name": "蓝莓",
-    "latency_ms": 567.4,
-    "http_status": 200,
-    "ts": "2026-12-04 06:30:38"
-  },
-  {
-    "url": "http://wdzzzyx.tttttttttt.top",
-    "name": "蓝莓",
     "latency_ms": 478.31,
     "http_status": 200,
     "ts": "2026-12-04 10:35:20"
@@ -105,11 +98,11 @@
     "ts": "2026-12-04 22:40:30"
   },
   {
-    "url": "http://duan.tttttttttt.top/",
-    "name": "导航中转",
-    "latency_ms": 497.01,
+    "url": "http://wdzzzyx.tttttttttt.top",
+    "name": "蓝莓",
+    "latency_ms": 525.76,
     "http_status": 200,
-    "ts": "2026-12-04 06:30:38"
+    "ts": "2026-12-05 02:45:27"
   },
   {
     "url": "http://duan.tttttttttt.top/",
@@ -138,6 +131,13 @@
     "latency_ms": 306.45,
     "http_status": 200,
     "ts": "2026-12-04 22:40:30"
+  },
+  {
+    "url": "http://duan.tttttttttt.top/",
+    "name": "导航中转",
+    "latency_ms": 490.41,
+    "http_status": 200,
+    "ts": "2026-12-05 02:45:27"
   },
   {
     "url": "http://www.shenyi.de5.net",
