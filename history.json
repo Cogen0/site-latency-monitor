@@ -177,13 +177,6 @@
   {
     "url": "http://home1.de5.net",
     "name": "导航",
-    "latency_ms": 594.33,
-    "http_status": 200,
-    "ts": "2026-11-29 08:20:28"
-  },
-  {
-    "url": "http://home1.de5.net",
-    "name": "导航",
     "latency_ms": 560.0,
     "http_status": 200,
     "ts": "2026-11-30 08:25:29"
@@ -208,5 +201,12 @@
     "latency_ms": 646.6,
     "http_status": 200,
     "ts": "2026-12-03 08:35:26"
+  },
+  {
+    "url": "http://home1.de5.net",
+    "name": "导航",
+    "latency_ms": 698.97,
+    "http_status": 200,
+    "ts": "2026-12-04 08:37:50"
   }
 ]
