@@ -142,13 +142,6 @@
   {
     "url": "http://www.shenyi.de5.net",
     "name": "森乙",
-    "latency_ms": 651.03,
-    "http_status": 200,
-    "ts": "2026-12-04 21:05:24"
-  },
-  {
-    "url": "http://www.shenyi.de5.net",
-    "name": "森乙",
     "latency_ms": 561.29,
     "http_status": 200,
     "ts": "2026-12-05 04:45:28"
@@ -173,6 +166,13 @@
     "latency_ms": 573.46,
     "http_status": 200,
     "ts": "2026-12-06 07:55:24"
+  },
+  {
+    "url": "http://www.shenyi.de5.net",
+    "name": "森乙",
+    "latency_ms": 605.73,
+    "http_status": 200,
+    "ts": "2026-12-06 09:00:42"
   },
   {
     "url": "http://home1.de5.net",
