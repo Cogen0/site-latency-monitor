@@ -36,12 +36,12 @@
       "next_ts": "2026-12-06 08:55:28"
     },
     "http://home1.de5.net": {
-      "run_count": 34,
-      "auto_runs": 33,
-      "last_ts": "2026-12-05 08:40:26",
-      "window_start": "2026-12-05 08:40:26",
+      "run_count": 35,
+      "auto_runs": 34,
+      "last_ts": "2026-12-06 08:45:30",
+      "window_start": "2026-12-06 08:45:30",
       "window_done": 0,
-      "window_next": "2026-12-06 21:05:19"
+      "window_next": "2026-12-08 00:08:00"
     }
   }
 }
