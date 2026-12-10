@@ -37,13 +37,6 @@
   {
     "url": "http://dkjdkj.tttttttttt.top/",
     "name": "云南高校论坛",
-    "latency_ms": 446.79,
-    "http_status": 200,
-    "ts": "2026-12-10 12:20:28"
-  },
-  {
-    "url": "http://dkjdkj.tttttttttt.top/",
-    "name": "云南高校论坛",
     "latency_ms": 345.36,
     "http_status": 200,
     "ts": "2026-12-10 14:25:22"
@@ -68,6 +61,13 @@
     "latency_ms": 294.43,
     "http_status": 200,
     "ts": "2026-12-10 20:25:24"
+  },
+  {
+    "url": "http://dkjdkj.tttttttttt.top/",
+    "name": "云南高校论坛",
+    "latency_ms": 516.88,
+    "http_status": 200,
+    "ts": "2026-12-10 22:25:28"
   },
   {
     "url": "http://wdzzzyx.tttttttttt.top",
@@ -142,13 +142,6 @@
   {
     "url": "http://www.shenyi.de5.net",
     "name": "森乙",
-    "latency_ms": 567.54,
-    "http_status": 200,
-    "ts": "2026-12-09 12:25:21"
-  },
-  {
-    "url": "http://www.shenyi.de5.net",
-    "name": "森乙",
     "latency_ms": 551.72,
     "http_status": 200,
     "ts": "2026-12-09 21:50:27"
@@ -173,6 +166,13 @@
     "latency_ms": 472.97,
     "http_status": 200,
     "ts": "2026-12-10 12:10:26"
+  },
+  {
+    "url": "http://www.shenyi.de5.net",
+    "name": "森乙",
+    "latency_ms": 525.96,
+    "http_status": 200,
+    "ts": "2026-12-10 22:25:28"
   },
   {
     "url": "http://home1.de5.net",
