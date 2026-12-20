@@ -37,13 +37,6 @@
   {
     "url": "http://dkjdkj.tttttttttt.top/",
     "name": "云南高校论坛",
-    "latency_ms": 472.06,
-    "http_status": 200,
-    "ts": "2026-12-19 22:55:24"
-  },
-  {
-    "url": "http://dkjdkj.tttttttttt.top/",
-    "name": "云南高校论坛",
     "latency_ms": 471.63,
     "http_status": 200,
     "ts": "2026-12-20 01:00:45"
@@ -68,6 +61,13 @@
     "latency_ms": 298.52,
     "http_status": 200,
     "ts": "2026-12-20 07:00:55"
+  },
+  {
+    "url": "http://dkjdkj.tttttttttt.top/",
+    "name": "云南高校论坛",
+    "latency_ms": 516.72,
+    "http_status": 200,
+    "ts": "2026-12-20 09:00:58"
   },
   {
     "url": "http://wdzzzyx.tttttttttt.top",
