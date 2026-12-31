@@ -30,10 +30,10 @@
       "last_ts": "2026-12-31 17:40:42"
     },
     "http://www.shenyi.de5.net": {
-      "run_count": 330,
-      "auto_runs": 329,
-      "last_ts": "2026-12-31 10:35:28",
-      "next_ts": "2026-12-31 21:21:31"
+      "run_count": 331,
+      "auto_runs": 330,
+      "last_ts": "2026-12-31 21:25:26",
+      "next_ts": "2027-01-01 05:19:26"
     },
     "http://home1.de5.net": {
       "run_count": 60,
